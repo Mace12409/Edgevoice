@@ -1,0 +1,16 @@
+.build/
+.bsp/
+xtool/
+DerivedData/
+*.ipa
+*.xcarchive
+*.xcodeproj
+*.xcworkspace
+*.p12
+*.p8
+*.pem
+*.key
+*.csr
+*.cer
+*.mobileprovision
+.DS_Store
